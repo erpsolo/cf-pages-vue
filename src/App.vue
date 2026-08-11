@@ -4,4 +4,5 @@ import HelloWorld from './components/HelloWorld.vue'
 
 <template>
   <HelloWorld />
+  <div>where is the people?</div>
 </template>
